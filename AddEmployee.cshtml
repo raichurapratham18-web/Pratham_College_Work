@@ -1,0 +1,35 @@
+﻿@model WebApplication1.Models.Employee
+
+@{
+    ViewData["Title"] = "Add Employee";
+    Layout = "_Layout";
+}
+
+<h1>Add Employee</h1>
+
+<form method="post">
+    <div>
+        <label asp-for="Name">Name:</label><br />
+        <input type="text" asp-for="Name" />
+    </div>
+    <br />
+    <div>
+        <label asp-for="Dept">Department:</label><br />
+        <input type="text" asp-for="Dept" />
+    </div>
+    <br />
+    <div>
+        <label asp-for="Salary">Salary:</label><br />
+        <input type="number" asp-for="Salary" />
+    </div>
+    <br />
+    <div>
+        <button type="submit">Submit</button>
+    </div>
+</form>
+
+@if (ViewBag.Message != null)
+{
+    <br />
+    <p><strong>@ViewBag.Message</strong></p>
+}
